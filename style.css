@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+}
+
+.cars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+
+.car {
+  background: white;
+  padding: 15px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.car:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.car img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.car h2 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.car p {
+  color: #555;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #e65c00;
+}
+
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .cars {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #search {
+    max-width: 90%;
+  }
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+form input {
+  padding: 8px;
+  margin: 5px;
+  width: 200px;
+}
+
+form button {
+  padding: 8px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #218838;
+}
